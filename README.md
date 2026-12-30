@@ -1,16 +1,27 @@
-## Hi there 👋
+# Akansha Totre
 
-<!--
-**atotre/atotre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+msba @ university of california, davis.  
+interested in product analytics, business operations, risk, and the data work that helps teams make better decisions.
 
-Here are some ideas to get you started:
+ai engineer at **isc**. previously risk consulting at **deloitte** and analytics at **ryder**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔭 now
+
+building up sql, a/b testing and power bi, one small project at a time.  
+projects land here as they ship.
+
+---
+
+## 🧠 focus
+
+product analytics · strategy and operations  
+risk, audit and compliance analytics  
+excel · alteryx · sql · power bi
+
+---
+
+## 🧊 elsewhere
+
+[linkedin](https://www.linkedin.com/in/akansha-totre/)
